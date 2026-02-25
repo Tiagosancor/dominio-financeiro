@@ -1,5 +1,4 @@
-﻿
-namespace DominioFinanceiro
+﻿namespace DominioFinanceiro
 {
     public enum TipoOperacao
     {
